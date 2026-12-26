@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T05:51:03+08:00",
+ "fetched_at": "2026-12-27T04:41:10+08:00",
  "shop_code": "TWI104",
  "shop_name": "台北雙連餐廳(雙連捷運站2號)",
  "order_type": "2",
@@ -5045,16 +5045,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "飲料",
      "count": 1,
      "options": [
@@ -5308,16 +5298,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "飲料",
      "count": 1,
@@ -7052,16 +7032,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "蛋撻",
      "count": 1,
      "options": [
@@ -8217,16 +8187,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "蛋撻",
      "count": 1,
      "options": [
@@ -8343,16 +8303,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "蛋撻",
      "count": 1,
@@ -9255,16 +9205,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "蛋撻",
      "count": 1,
      "options": [
@@ -9611,16 +9551,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "配餐",
      "count": 1,
      "options": [
@@ -9713,16 +9643,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "配餐",
      "count": 1,
@@ -10631,16 +10551,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "炸雞",
      "count": 1,
      "options": [
@@ -10765,16 +10675,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "炸雞",
      "count": 1,
@@ -10901,16 +10801,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "漢堡",
      "count": 1,
      "options": [
@@ -11027,16 +10917,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "炸雞",
      "count": 1,
@@ -11302,16 +11182,6 @@
      ]
     },
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "飲料",
      "count": 1,
      "options": [
@@ -11539,16 +11409,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "炸雞",
      "count": 1,
@@ -11800,16 +11660,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "蛋撻",
      "count": 1,
@@ -12187,16 +12037,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "配餐",
      "count": 1,
@@ -13921,16 +13761,6 @@
      ]
     },
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "蛋撻",
      "count": 1,
      "options": [
@@ -14345,16 +14175,6 @@
       {
        "name": "青花椒香麻脆雞(辣)",
        "add_price": 7
-      }
-     ]
-    },
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
       }
      ]
     },
@@ -15370,16 +15190,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 2,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "蛋撻",
      "count": 1,
      "options": [
@@ -15822,16 +15632,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "蛋撻",
      "count": 6,
@@ -17401,16 +17201,6 @@
      ]
     },
     {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "配餐",
      "count": 1,
      "options": [
@@ -17508,16 +17298,6 @@
       {
        "name": "青花椒香麻脆雞(辣)",
        "add_price": 7
-      }
-     ]
-    },
-    {
-     "title": "烤雞",
-     "count": 1,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
       }
      ]
     },
@@ -17987,16 +17767,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 2,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "蛋撻",
      "count": 6,
@@ -19154,16 +18924,6 @@
    ],
    "slots": [
     {
-     "title": "烤雞",
-     "count": 3,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
-    {
      "title": "蛋撻",
      "count": 6,
      "options": [
@@ -19265,16 +19025,6 @@
     5
    ],
    "slots": [
-    {
-     "title": "烤雞",
-     "count": 2,
-     "options": [
-      {
-       "name": "義式香草紙包雞",
-       "add_price": 0
-      }
-     ]
-    },
     {
      "title": "炸雞",
      "count": 5,
